@@ -1,0 +1,19 @@
+{
+  "name": "qa-api-automation-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+"scripts": {
+  "test": "playwright test",
+  "test:api": "playwright test --workers=1",
+  "report": "playwright show-report"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "typescript": "^7.1.2"
+  }
+}
